@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="100" viewBox="0 0 600 100">
+  <!-- Apple -->
+  <path fill="#df4b39" d="M49 29C21 17 8 40 18 68Q29 96 46 88Q50 86 56 88C82 98 99 29 70 26Q61 23 49 29Z"/>
+  <path fill="#b83126" d="M74 28C100 43 79 99 56 88Q51 86 46 88Q37 92 30 84C60 89 84 53 74 28Z"/>
+  <path fill="none" stroke="#783e20" stroke-width="5" stroke-linecap="round" d="M49 33Q49 20 42 12"/>
+  <path fill="#347640" d="M49 23Q52 4 78 9Q69 27 49 23"/>
+  <path fill="none" stroke="#ffad82" stroke-width="6" stroke-linecap="round" d="M26 50Q26 41 34 38"/>
+
+  <!-- Banana -->
+  <g transform="translate(100)">
+    <path fill="#f0ab22" d="M12 73C50 69 66 46 67 19L77 12Q79 27 86 35C102 73 48 104 12 80Z"/>
+    <path fill="#ffd34b" d="M11 73C48 66 63 44 66 21L75 17C94 51 52 94 12 79Z"/>
+    <path fill="#ffe795" d="M18 74Q64 61 70 24Q71 64 18 74"/>
+    <path fill="#8d7331" d="M66 24L62 10L72 7L77 19Z"/>
+    <path fill="#764529" d="M10 72L16 73L15 81L9 79ZM61 9L72 6L73 11L63 14Z"/>
+    <path fill="none" stroke="#d28823" stroke-width="2" stroke-linecap="round" d="M36 83Q73 76 83 44"/>
+  </g>
+
+  <!-- Carrot -->
+  <g transform="translate(200)">
+    <path fill="#307542" d="M60 40C70 27 75 6 87 11Q94 18 60 40M60 38C49 4 75 0 65 25Z"/>
+    <path fill="#61a145" d="M61 36Q89 15 94 25Q100 34 61 36M58 35Q40 19 49 15Q56 10 58 35"/>
+    <path fill="#f78427" d="M9 90C7 87 34 28 49 27C60 25 78 42 71 52C65 62 12 95 9 90Z"/>
+    <path fill="#d8581c" d="M9 90Q62 53 66 36Q77 46 71 52C65 62 12 95 9 90"/>
+    <path fill="none" stroke="#c6521b" stroke-width="3" stroke-linecap="round" d="M38 36L47 44M54 59L48 53M24 60L30 65"/>
+    <path fill="none" stroke="#ffc568" stroke-width="4" stroke-linecap="round" d="M42 37L33 50"/>
+  </g>
+
+  <!-- Broccoli -->
+  <g transform="translate(300)">
+    <path fill="#7eb344" d="M41 87L41 67L16 43L29 38L46 53L44 31H60L56 56L76 37L85 46L60 70L62 87Q51 92 41 87"/>
+    <path fill="#579036" d="M51 88L54 65L79 40L85 46L60 70L62 87Z"/>
+    <path fill="#246842" d="M14 52A15 15 0 0 1 19 25Q23 12 37 15Q51 0 65 16Q82 13 83 28C104 36 91 61 73 55Q61 64 51 54Q42 61 31 54Q22 60 14 52"/>
+    <g fill="#39874a">
+      <circle cx="23" cy="36" r="13"/><circle cx="36" cy="27" r="13"/>
+      <circle cx="52" cy="24" r="16"/><circle cx="69" cy="30" r="14"/>
+      <circle cx="80" cy="39" r="11"/><circle cx="45" cy="40" r="13"/>
+    </g>
+    <path fill="#67a947" d="M13 37Q12 24 24 24Q25 14 38 16Q49 0 64 14Q50 11 45 24Q34 20 30 30Q18 26 13 37"/>
+  </g>
+
+  <!-- Orange -->
+  <g transform="translate(400)">
+    <circle cx="49" cy="55" r="36" fill="#ffa11d"/>
+    <path fill="#ec791b" d="M75 30A36 36 0 0 1 20 76Q50 94 69 66Q80 49 75 30"/>
+    <path fill="#277344" d="M50 23Q66 1 87 15Q75 33 50 23"/>
+    <path fill="none" stroke="#698237" stroke-width="5" stroke-linecap="round" d="M51 25L44 10"/>
+    <path fill="none" stroke="#ffce60" stroke-width="6" stroke-linecap="round" d="M25 48Q28 39 36 36"/>
+    <g fill="#d86814"><circle cx="62" cy="64" r="2"/><circle cx="54" cy="71" r="1.6"/><circle cx="67" cy="54" r="1.6"/></g>
+  </g>
+
+  <!-- Spinach -->
+  <g transform="translate(500)">
+    <path fill="#539342" d="M45 70C15 70 2 31 18 24C37 16 53 50 45 70"/>
+    <path fill="#277644" d="M49 73C28 54 25 10 53 7C80 4 79 48 49 73"/>
+    <path fill="#409052" d="M48 76Q47 38 72 28C96 18 99 68 48 76"/>
+    <path fill="none" stroke="#a4c862" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M47 91L48 69L54 19M52 39L42 29M50 53L64 39M53 90L45 70L22 35M40 63L24 55M43 90L48 75L81 40M62 60L77 56"/>
+  </g>
+</svg>
